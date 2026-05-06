@@ -1,4 +1,4 @@
-# Live Meeting Copilot MVP (Groq-only)
+# Live Meeting Copilot  (Groq-only)
 
 Polished 3-column MVP for live meeting assistance:
 
